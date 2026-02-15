@@ -1,0 +1,34 @@
+cff-version: 1.2.0
+message: "If you use this software or methodology, please cite it as below."
+authors:
+  - family-names: "Arshad"
+    given-names: "Muhammad"
+    email: "marshad.dev@gmail.com"
+    country: "PK"
+title: "Atomic Vector Symbolic Architecture: Physics-Inspired Hyperdimensional Computing for Explainable AI"
+version: 1.0.0
+date-released: 2026-02-15
+repository-code: "https://github.com/muhammadarshad/atomic-vsa"
+preferred-citation:
+  type: article
+  authors:
+    - family-names: "Arshad"
+      given-names: "Muhammad"
+  title: "Atomic Vector Symbolic Architecture: Physics-Inspired Hyperdimensional Computing for Explainable AI"
+  year: 2026
+  month: 2
+  status: preprint
+keywords:
+  - "Vector Symbolic Architectures"
+  - "Hyperdimensional Computing"
+  - "Clinical Decision Support"
+  - "Explainable AI"
+  - "Deterministic AI"
+  - "Green AI"
+abstract: >
+  The Atomic Vector Symbolic Architecture (Atomic VSA) is a deterministic AI framework 
+  grounded in hyperdimensional computing. Using 10,048-dimensional bipolar vectors with 
+  thermometer encoding and IDF weighting, the system achieves 92.5% F1 on 25-category 
+  clinical triage with 11.97ms inference latency on commodity CPUs. The framework 
+  provides algebraically invertible operations enabling full explainability without 
+  post-hoc interpretation methods.

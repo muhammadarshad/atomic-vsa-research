@@ -1,0 +1,151 @@
+PatientID,Age,Gender,SBP,DBP,HR,Temperature,Dx1,Dx2,Dx3,PrimaryDx,Severity,Profile
+P001,65,Male,169,104,75,36.8,Hypertension,Diabetes,,Diabetes,4,Cardiometabolic
+P002,67,Male,166,102,80,36.5,Hypertension,Diabetes,Obesity,Diabetes,4,Metabolic Syndrome
+P003,58,Male,133,91,85,36.3,Hypertension,Diabetes,Obesity,Diabetes,4,Metabolic Syndrome
+P004,58,Male,144,82,83,37.0,Diabetes,CKD,,CKD,6,Diabetic Nephropathy
+P005,47,Female,131,106,81,36.2,Hypertension,Diabetes,Obesity,Diabetes,4,Metabolic Syndrome
+P006,34,Female,170,78,86,36.7,Hypertension,Diabetes,,Diabetes,4,Cardiometabolic
+P007,77,Male,190,88,92,37.0,Hypertension,Diabetes,Obesity,Diabetes,4,Metabolic Syndrome
+P008,64,Male,158,101,80,36.3,Hypertension,Diabetes,Obesity,Diabetes,4,Metabolic Syndrome
+P009,34,Female,158,110,75,36.6,Hypertension,,,Hypertension,3,Single-HTN
+P010,77,Female,125,54,61,37.2,Hypertension,Arrhythmia,CHF,CHF,9,Cardiac Complex
+P011,50,Female,169,55,117,36.1,Hypertension,Arrhythmia,CHF,CHF,9,Cardiac Complex
+P012,64,Female,189,117,92,36.6,Hypertension,Diabetes,,Diabetes,4,Cardiometabolic
+P013,73,Female,126,105,87,36.5,Hypertension,Diabetes,,Diabetes,4,Cardiometabolic
+P014,59,Female,128,92,70,37.0,Hypertension,Diabetes,,Diabetes,4,Cardiometabolic
+P015,83,Male,182,86,89,36.8,Hypertension,Diabetes,Obesity,Diabetes,4,Metabolic Syndrome
+P016,56,Male,122,62,100,36.9,Hypertension,Arrhythmia,,Arrhythmia,7,CV Risk
+P017,80,Female,172,112,111,36.3,Hypertension,Arrhythmia,CHF,CHF,9,Cardiac Complex
+P018,49,Female,138,86,81,36.8,Hypertension,Diabetes,Obesity,Diabetes,4,Metabolic Syndrome
+P019,47,Female,168,87,99,36.9,Hypertension,Diabetes,Obesity,Diabetes,4,Metabolic Syndrome
+P020,53,Female,179,77,99,36.5,Hypertension,Diabetes,Obesity,Diabetes,4,Metabolic Syndrome
+P021,79,Female,173,89,77,36.9,Hypertension,Diabetes,,Diabetes,4,Cardiometabolic
+P022,75,Male,156,87,100,36.4,Hypertension,Diabetes,,Diabetes,4,Cardiometabolic
+P023,39,Female,132,118,70,36.7,Hypertension,Diabetes,Obesity,Diabetes,4,Metabolic Syndrome
+P024,32,Female,123,92,77,36.7,Hypertension,Diabetes,,Diabetes,4,Cardiometabolic
+P025,49,Female,99,106,144,36.9,Hypertension,Arrhythmia,CHF,CHF,9,Cardiac Complex
+P026,75,Male,176,112,72,36.5,Hypertension,,,Hypertension,3,Single-HTN
+P027,78,Female,129,80,84,36.7,COPD,Asthma,,COPD,5,Airway Disease
+P028,63,Female,120,94,80,36.9,Hypertension,Diabetes,Obesity,Diabetes,4,Metabolic Syndrome
+P029,36,Male,146,107,102,37.1,Diabetes,Hypertension,COPD,COPD,5,Triple Burden
+P030,78,Female,164,105,43,36.5,Hypertension,Arrhythmia,CHF,CHF,9,Cardiac Complex
+P031,78,Female,143,87,77,36.6,Diabetes,CKD,,CKD,6,Diabetic Nephropathy
+P032,52,Female,167,82,104,36.1,Hypertension,Arrhythmia,CHF,CHF,9,Cardiac Complex
+P033,36,Female,139,109,62,36.5,Hypertension,Arrhythmia,CHF,CHF,9,Cardiac Complex
+P034,73,Male,159,109,72,36.8,Hypertension,Diabetes,,Diabetes,4,Cardiometabolic
+P035,39,Male,166,78,91,36.1,Diabetes,CKD,,CKD,6,Diabetic Nephropathy
+P036,35,Male,100,68,104,38.2,COPD,Pneumonia,,Pneumonia,8,Respiratory Crisis
+P037,36,Female,184,100,70,37.1,Hypertension,Diabetes,Obesity,Diabetes,4,Metabolic Syndrome
+P038,71,Male,157,77,91,37.2,Hypertension,Diabetes,Obesity,Diabetes,4,Metabolic Syndrome
+P039,80,Female,177,75,74,36.9,Diabetes,CKD,,CKD,6,Diabetic Nephropathy
+P040,59,Male,155,93,95,36.7,Diabetes,CKD,,CKD,6,Diabetic Nephropathy
+P041,60,Male,160,81,89,36.7,Diabetes,Hypertension,COPD,COPD,5,Triple Burden
+P042,31,Female,127,70,61,36.6,Healthy,,,Healthy,0,Healthy
+P043,83,Female,182,84,95,36.9,Hypertension,Diabetes,Obesity,Diabetes,4,Metabolic Syndrome
+P044,83,Male,135,119,96,37.2,Hypertension,Diabetes,,Diabetes,4,Cardiometabolic
+P045,42,Female,189,95,92,36.8,Hypertension,Diabetes,,Diabetes,4,Cardiometabolic
+P046,38,Male,184,99,99,36.5,Hypertension,Diabetes,Obesity,Diabetes,4,Metabolic Syndrome
+P047,84,Male,170,89,77,36.3,Hypertension,Diabetes,,Diabetes,4,Cardiometabolic
+P048,80,Male,133,92,79,36.9,Hypertension,Diabetes,,Diabetes,4,Cardiometabolic
+P049,39,Female,118,77,86,39.5,COPD,Pneumonia,,Pneumonia,8,Respiratory Crisis
+P050,62,Male,136,90,100,36.7,Hypertension,Diabetes,Obesity,Diabetes,4,Metabolic Syndrome
+P051,34,Male,146,88,74,37.0,Hypertension,Diabetes,Obesity,Diabetes,4,Metabolic Syndrome
+P052,82,Male,166,78,74,36.9,Hypertension,Arrhythmia,,Arrhythmia,7,CV Risk
+P053,83,Female,123,82,86,36.6,Hypertension,Diabetes,Obesity,Diabetes,4,Metabolic Syndrome
+P054,41,Male,190,84,100,36.8,Hypertension,Diabetes,,Diabetes,4,Cardiometabolic
+P055,54,Female,134,75,100,37.0,COPD,Asthma,,COPD,5,Airway Disease
+P056,72,Male,139,76,78,37.1,Hypertension,Diabetes,Obesity,Diabetes,4,Metabolic Syndrome
+P057,81,Female,161,73,99,36.4,Hypertension,Diabetes,,Diabetes,4,Cardiometabolic
+P058,47,Female,152,93,95,36.9,Diabetes,CKD,,CKD,6,Diabetic Nephropathy
+P059,55,Female,137,108,71,37.2,Hypertension,Diabetes,,Diabetes,4,Cardiometabolic
+P060,57,Male,168,107,82,36.4,Hypertension,Diabetes,,Diabetes,4,Cardiometabolic
+P061,30,Male,162,94,106,37.1,Diabetes,Hypertension,COPD,COPD,5,Triple Burden
+P062,44,Male,137,75,85,36.6,Hypertension,Diabetes,,Diabetes,4,Cardiometabolic
+P063,78,Male,154,110,81,36.6,Hypertension,,,Hypertension,3,Single-HTN
+P064,37,Male,179,95,97,36.1,Diabetes,CKD,,CKD,6,Diabetic Nephropathy
+P065,35,Female,147,83,84,36.3,Hypertension,Diabetes,,Diabetes,4,Cardiometabolic
+P066,49,Male,121,88,96,37.1,Diabetes,,,Diabetes,4,Single-DM
+P067,36,Male,174,85,98,36.4,Hypertension,Diabetes,Obesity,Diabetes,4,Metabolic Syndrome
+P068,80,Female,127,120,81,37.0,Hypertension,Diabetes,,Diabetes,4,Cardiometabolic
+P069,37,Male,128,77,86,36.9,Diabetes,,,Diabetes,4,Single-DM
+P070,82,Male,146,83,100,36.4,Hypertension,Diabetes,Obesity,Diabetes,4,Metabolic Syndrome
+P071,60,Female,155,74,84,37.1,Hypertension,Diabetes,Obesity,Diabetes,4,Metabolic Syndrome
+P072,64,Male,146,93,87,36.3,Hypertension,Diabetes,,Diabetes,4,Cardiometabolic
+P073,70,Male,134,112,89,36.8,Hypertension,Diabetes,Obesity,Diabetes,4,Metabolic Syndrome
+P074,30,Female,177,53,53,36.9,Hypertension,Arrhythmia,CHF,CHF,9,Cardiac Complex
+P075,37,Male,131,75,76,36.3,Hypertension,Diabetes,Obesity,Diabetes,4,Metabolic Syndrome
+P076,83,Female,167,99,91,36.5,Hypertension,Diabetes,Obesity,Diabetes,4,Metabolic Syndrome
+P077,43,Female,132,70,80,36.7,Hypertension,Diabetes,Obesity,Diabetes,4,Metabolic Syndrome
+P078,41,Female,171,116,81,36.7,Hypertension,Diabetes,,Diabetes,4,Cardiometabolic
+P079,64,Female,129,70,100,37.0,COPD,Asthma,,COPD,5,Airway Disease
+P080,56,Female,189,80,77,36.7,Hypertension,Diabetes,Obesity,Diabetes,4,Metabolic Syndrome
+P081,57,Female,122,79,107,36.9,COPD,Pneumonia,,Pneumonia,8,Respiratory Crisis
+P082,83,Female,180,87,95,36.5,Hypertension,Diabetes,Obesity,Diabetes,4,Metabolic Syndrome
+P083,54,Male,93,81,99,37.0,Hypertension,Arrhythmia,CHF,CHF,9,Cardiac Complex
+P084,81,Female,166,103,90,36.3,Hypertension,Diabetes,,Diabetes,4,Cardiometabolic
+P085,40,Male,162,88,77,36.7,Hypertension,Diabetes,Obesity,Diabetes,4,Metabolic Syndrome
+P086,54,Female,187,71,97,36.9,Hypertension,Diabetes,Obesity,Diabetes,4,Metabolic Syndrome
+P087,48,Male,151,70,73,36.7,Diabetes,CKD,,CKD,6,Diabetic Nephropathy
+P088,54,Female,131,102,71,36.8,Hypertension,Diabetes,Obesity,Diabetes,4,Metabolic Syndrome
+P089,85,Female,121,66,93,36.8,COPD,Pneumonia,,Pneumonia,8,Respiratory Crisis
+P090,50,Female,136,62,109,39.9,COPD,Pneumonia,,Pneumonia,8,Respiratory Crisis
+P091,59,Male,179,91,89,37.2,Hypertension,Diabetes,Obesity,Diabetes,4,Metabolic Syndrome
+P092,78,Male,166,75,75,36.4,Hypertension,Arrhythmia,,Arrhythmia,7,CV Risk
+P093,57,Female,104,83,99,39.1,COPD,Pneumonia,,Pneumonia,8,Respiratory Crisis
+P094,37,Female,177,93,75,36.9,Hypertension,,,Hypertension,3,Single-HTN
+P095,78,Male,107,79,130,36.6,Hypertension,Arrhythmia,,Arrhythmia,7,CV Risk
+P096,35,Male,133,93,92,36.4,Hypertension,Arrhythmia,CHF,CHF,9,Cardiac Complex
+P097,56,Male,161,109,100,36.3,Hypertension,Diabetes,Obesity,Diabetes,4,Metabolic Syndrome
+P098,83,Male,161,100,99,36.9,Hypertension,Arrhythmia,,Arrhythmia,7,CV Risk
+P099,58,Female,137,76,94,36.4,Hypertension,Diabetes,,Diabetes,4,Cardiometabolic
+P100,76,Male,155,84,84,36.0,Diabetes,CKD,,CKD,6,Diabetic Nephropathy
+P101,64,Male,133,84,91,37.3,COPD,Asthma,,COPD,5,Airway Disease
+P102,43,Male,124,104,75,36.2,Hypertension,Diabetes,Obesity,Diabetes,4,Metabolic Syndrome
+P103,69,Female,155,90,113,36.5,Hypertension,Arrhythmia,CHF,CHF,9,Cardiac Complex
+P104,34,Male,179,115,70,36.7,Hypertension,,,Hypertension,3,Single-HTN
+P105,63,Female,161,72,86,36.8,Hypertension,Diabetes,,Diabetes,4,Cardiometabolic
+P106,83,Male,158,93,86,37.1,Hypertension,Diabetes,,Diabetes,4,Cardiometabolic
+P107,76,Female,164,117,130,36.3,Hypertension,Arrhythmia,,Arrhythmia,7,CV Risk
+P108,42,Male,157,77,86,36.7,Hypertension,Diabetes,Obesity,Diabetes,4,Metabolic Syndrome
+P109,51,Female,180,118,83,36.3,Hypertension,Diabetes,Obesity,Diabetes,4,Metabolic Syndrome
+P110,63,Male,183,83,77,36.9,Hypertension,Diabetes,Obesity,Diabetes,4,Metabolic Syndrome
+P111,53,Female,175,80,107,37.5,Diabetes,Hypertension,COPD,COPD,5,Triple Burden
+P112,33,Male,169,102,75,37.1,Hypertension,Diabetes,Obesity,Diabetes,4,Metabolic Syndrome
+P113,55,Female,162,93,91,36.6,Hypertension,Diabetes,Obesity,Diabetes,4,Metabolic Syndrome
+P114,65,Female,164,92,86,36.7,Hypertension,Diabetes,Obesity,Diabetes,4,Metabolic Syndrome
+P115,80,Male,90,119,148,37.1,Hypertension,Arrhythmia,CHF,CHF,9,Cardiac Complex
+P116,32,Female,176,106,89,37.0,Hypertension,,,Hypertension,3,Single-HTN
+P117,61,Female,129,81,98,36.9,Hypertension,Diabetes,,Diabetes,4,Cardiometabolic
+P118,30,Male,150,84,119,36.6,Hypertension,Arrhythmia,CHF,CHF,9,Cardiac Complex
+P119,84,Female,154,94,84,36.0,Diabetes,CKD,,CKD,6,Diabetic Nephropathy
+P120,38,Female,121,62,91,38.3,COPD,Pneumonia,,Pneumonia,8,Respiratory Crisis
+P121,32,Female,157,92,76,37.0,Hypertension,,,Hypertension,3,Single-HTN
+P122,62,Male,136,76,88,36.7,Hypertension,Diabetes,,Diabetes,4,Cardiometabolic
+P123,71,Female,143,95,73,36.4,Hypertension,Diabetes,,Diabetes,4,Cardiometabolic
+P124,77,Male,133,106,72,36.2,Diabetes,CKD,,CKD,6,Diabetic Nephropathy
+P125,52,Male,110,72,71,37.0,Healthy,,,Healthy,0,Healthy
+P126,60,Female,151,76,74,36.6,Diabetes,CKD,,CKD,6,Diabetic Nephropathy
+P127,65,Male,185,116,90,36.6,Hypertension,Diabetes,Obesity,Diabetes,4,Metabolic Syndrome
+P128,58,Female,127,98,73,36.7,Hypertension,Diabetes,,Diabetes,4,Cardiometabolic
+P129,34,Female,123,101,80,36.3,Hypertension,Diabetes,Obesity,Diabetes,4,Metabolic Syndrome
+P130,73,Female,183,78,92,37.0,Hypertension,Diabetes,,Diabetes,4,Cardiometabolic
+P131,30,Female,186,84,60,36.5,Hypertension,Arrhythmia,CHF,CHF,9,Cardiac Complex
+P132,32,Male,151,86,93,36.9,Diabetes,Hypertension,COPD,COPD,5,Triple Burden
+P133,84,Female,121,88,104,36.9,Hypertension,Arrhythmia,CHF,CHF,9,Cardiac Complex
+P134,39,Female,148,99,100,36.5,Hypertension,Diabetes,,Diabetes,4,Cardiometabolic
+P135,83,Male,104,112,56,36.7,Hypertension,Arrhythmia,CHF,CHF,9,Cardiac Complex
+P136,84,Female,131,94,83,37.0,Hypertension,Diabetes,,Diabetes,4,Cardiometabolic
+P137,55,Female,98,57,69,36.1,Hypertension,Arrhythmia,CHF,CHF,9,Cardiac Complex
+P138,82,Female,164,65,87,37.1,Hypertension,Arrhythmia,CHF,CHF,9,Cardiac Complex
+P139,55,Female,136,80,90,36.3,Hypertension,Arrhythmia,,Arrhythmia,7,CV Risk
+P140,81,Female,127,84,45,37.0,Hypertension,Arrhythmia,,Arrhythmia,7,CV Risk
+P141,62,Female,170,107,91,36.4,Hypertension,Diabetes,,Diabetes,4,Cardiometabolic
+P142,70,Male,125,85,90,40.1,COPD,Pneumonia,,Pneumonia,8,Respiratory Crisis
+P143,46,Male,160,105,92,36.7,Hypertension,Diabetes,,Diabetes,4,Cardiometabolic
+P144,71,Female,158,76,80,36.6,Hypertension,Diabetes,,Diabetes,4,Cardiometabolic
+P145,67,Female,125,111,75,36.4,Hypertension,Diabetes,Obesity,Diabetes,4,Metabolic Syndrome
+P146,75,Male,161,83,79,36.4,Hypertension,Diabetes,Obesity,Diabetes,4,Metabolic Syndrome
+P147,59,Male,121,79,85,39.4,COPD,Pneumonia,,Pneumonia,8,Respiratory Crisis
+P148,59,Male,162,81,93,36.9,Hypertension,Diabetes,,Diabetes,4,Cardiometabolic
+P149,72,Female,101,86,69,36.9,Hypertension,Arrhythmia,,Arrhythmia,7,CV Risk
+P150,50,Female,161,71,78,36.9,Hypertension,Diabetes,,Diabetes,4,Cardiometabolic

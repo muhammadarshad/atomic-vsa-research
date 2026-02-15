@@ -1,0 +1,16 @@
+name = "VSA"
+uuid = "6c4a8f90-1234-5678-9abc-def012345678"
+authors = ["Muhammad Arshad"]
+version = "0.1.0"
+
+[deps]
+Dates = "ade2ca69-8e8e-5c9f-8b92-5d5d00d6a979"
+LinearAlgebra = "37e2e46d-f89d-539d-b4ee-838fcccc9c8e"
+LoopVectorization = "bdcacae8-1622-11e9-2a5c-532679323890"
+Printf = "de0858da-6303-5e67-8623-71f2432f5229"
+Random = "9a3f8284-a2c9-5f02-9a11-845980a1fd5c"
+Statistics = "10745b16-79ce-11e8-11f9-7d13ad32a3b2"
+
+[compat]
+julia = "1.9"
+LoopVectorization = "0.12"

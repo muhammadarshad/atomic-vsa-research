@@ -1,0 +1,20 @@
+# Julia
+Manifest.toml
+*.jl.cov
+*.jl.mem
+deps/deps.jl
+
+# LaTeX
+*.aux
+*.log
+*.out
+*.synctex.gz
+
+# IDE
+.vscode/
+*.swp
+*~
+
+# OS
+.DS_Store
+Thumbs.db
